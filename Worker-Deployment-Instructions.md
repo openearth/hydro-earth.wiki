@@ -26,11 +26,10 @@ Steps:
 * Pc-raster has dependencies on many ubuntu packages that are not (easily) installed on GCP debian python image. Wflow generator is thus built with ubuntu 18.04 to keep Christine sane. 
 * Need to build and push custom image for wflow to container registry bc the build times out on GAE deployment (pcraster install takes too long): 
 
-docker build . -t eu.gcr.io/hydro-model-generator-wflow/wflow 
+docker build . -t eu.gcr.io/hydro-earth/wflow 
 
-docker push eu.gcr.io/hydro-model-generator-wflow/wflow 
+docker push eu.gcr.io/hydro-earth/wflow 
 
 *Then deploy app with image tagged: 
 
-gcloud app deploy –image-url eu.gcr.io/hydro-model-generator-wflow/wflow 
-
+gcloud app deploy --image-url eu.gcr.io/hydro-earth/wflow --project hydro-earth
