@@ -28,6 +28,8 @@ Steps:
 
 docker build . -t eu.gcr.io/hydro-model-generator-wflow/wflow 
 
+copy configuration file to /hydro-earth/hydroearth/config_privatekey.json 
+
 docker push eu.gcr.io/hydro-model-generator-wflow/wflow 
 
 *Then deploy app with image tagged: 
