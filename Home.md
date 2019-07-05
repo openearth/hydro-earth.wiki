@@ -1,1 +1,1 @@
-Welcome to the hydro-earth wiki!
+[Worker Deployment Instructions]
